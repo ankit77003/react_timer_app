@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react_timer_app/static/css/main.837a4baf.css",
+    "main.js": "/react_timer_app/static/js/main.d6238354.js",
+    "static/js/453.09e12387.chunk.js": "/react_timer_app/static/js/453.09e12387.chunk.js",
+    "index.html": "/react_timer_app/index.html",
+    "main.837a4baf.css.map": "/react_timer_app/static/css/main.837a4baf.css.map",
+    "main.d6238354.js.map": "/react_timer_app/static/js/main.d6238354.js.map",
+    "453.09e12387.chunk.js.map": "/react_timer_app/static/js/453.09e12387.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.837a4baf.css",
+    "static/js/main.d6238354.js"
+  ]
+}
