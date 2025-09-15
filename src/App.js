@@ -1,23 +1,34 @@
-import logo from './logo.svg';
+import { useRef, useState } from 'react';
 import './App.css';
 
 function App() {
+  const[timer,setTimer]=useState(0);
+  let timerRef=useRef(null);
+  function startTimer(){
+      timerRef.current=setInterval(() => {
+        setTimer(timer=>timer+1);
+      }, 1000);
+  }
+  function stopTimer(){
+      clearInterval(timerRef.current);
+      timerRef.current=null;
+  }
+  function resetTimer(){
+    stopTimer();
+    setTimer(0);
+
+  }
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <h1>StopWatch: {timer} secs</h1>
+
+      <button onClick={startTimer}>Start</button>
+      <br/>
+      <br/>
+      <button onClick={stopTimer}>Stop</button>
+      <br/>
+      <br/>
+      <button onClick={resetTimer}>Reset</button>
     </div>
   );
 }
